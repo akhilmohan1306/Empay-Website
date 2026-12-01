@@ -2882,8 +2882,16 @@ html.menu-open .stacked-menu__card {
   border: 1px solid rgba(255, 255, 255, 0.09);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 1.25rem;
+  justify-content: flex-start;
+  gap: 1.15rem;
+}
+
+.footer-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
 }
 
 .footer-card--cta {
@@ -2936,6 +2944,7 @@ html.menu-open .stacked-menu__card {
 }
 
 .channel-row {
+  flex: 1;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -3001,9 +3010,15 @@ html.menu-open .stacked-menu__card {
 }
 
 .footer-form__fields {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.55rem;
+}
+
+@media (max-width: 640px) {
+  .footer-form__fields {
+    grid-template-columns: 1fr;
+  }
 }
 
 .footer-form input,
@@ -3022,6 +3037,7 @@ html.menu-open .stacked-menu__card {
 }
 
 .footer-form textarea {
+  grid-column: 1 / -1;
   height: auto;
   min-height: 76px;
   padding: 0.75rem 1.15rem;
