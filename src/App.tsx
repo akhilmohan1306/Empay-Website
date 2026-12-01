@@ -1892,53 +1892,6 @@ export function App() {
                   );
                 })}
               </div>
-
-              {/* Marquee Ticker Trust Bar */}
-              <div className="clients-marquee" aria-hidden="true">
-                <div className="clients-marquee__track">
-                  <span>ISSUER BANKS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>RUPAY</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>VISA</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>MASTERCARD</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>AMERICAN EXPRESS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>ACQUIRER BANKS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>PA-DSS CERTIFIED</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>PAYMENT SERVICE PROVIDERS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>POS &amp; IPG</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>EST. 2008</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  {/* Repeat for seamless loop */}
-                  <span>ISSUER BANKS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>RUPAY</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>VISA</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>MASTERCARD</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>AMERICAN EXPRESS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>ACQUIRER BANKS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>PA-DSS CERTIFIED</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>PAYMENT SERVICE PROVIDERS</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>POS &amp; IPG</span>
-                  <span className="clients-marquee__dot">✦</span>
-                  <span>EST. 2008</span>
-                  <span className="clients-marquee__dot">✦</span>
-                </div>
-              </div>
             </div>
           </section>
 
