@@ -1900,6 +1900,17 @@ export function App() {
               ===================================================== */}
           <section className="partners-section" id="partners" data-theme-trigger="dark">
             <div className="container partners-inner">
+              <div className="section-head section-head--center" style={{ marginBottom: "2rem" }}>
+                <span className="pill-eyebrow">OUR CLIENTS</span>
+                <h2
+                  className="section-h2"
+                  data-split="chars"
+                  aria-label="Our Clients & Partners"
+                >
+                  <SplitText mode="chars" text="Our Clients & Partners" />
+                </h2>
+              </div>
+
               {/* Continuous Sliding Marquee Ticker */}
               <div className="partners-marquee-wrap" aria-label="Our Clients and Partners">
                 <div className="partners-marquee">
