@@ -26,49 +26,64 @@ const ABOUT_STATEMENT =
   "Understanding Finance. Building Technology That Works. Since 2008, Empay Software Solutions Private Limited has been working at the intersection of financial services and technology.";
 
 function renderLogoMark(name: string, _type?: "client" | "partner") {
-  if (name === "Logo 1") {
+  if (name === "South Indian Bank") {
     return (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        <polygon points="20 4 36 13 36 27 20 36 4 27 4 13" />
-        <circle cx="20" cy="20" r="5" fill="currentColor" fillOpacity="0.25" />
-        <line x1="20" y1="4" x2="20" y2="15" />
-        <line x1="20" y1="25" x2="20" y2="36" />
+        <path d="M20 5L34 12H6L20 5Z" fill="currentColor" fillOpacity="0.18" />
+        <line x1="10" y1="16" x2="10" y2="29" />
+        <line x1="20" y1="16" x2="20" y2="29" stroke="var(--orange)" />
+        <line x1="30" y1="16" x2="30" y2="29" />
+        <line x1="6" y1="33" x2="34" y2="33" />
       </svg>
     );
   }
-  if (name === "Logo 2") {
-    return (
-      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2">
-        <circle cx="16" cy="20" r="11" />
-        <circle cx="24" cy="20" r="11" strokeDasharray="3 3" />
-        <circle cx="20" cy="20" r="4" fill="currentColor" fillOpacity="0.3" />
-      </svg>
-    );
-  }
-  if (name === "Logo 3") {
-    return (
-      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        <polygon points="20 3 37 20 20 37 3 20" />
-        <polyline points="15 20 20 15 25 20" />
-        <polyline points="15 25 20 20 25 25" />
-      </svg>
-    );
-  }
-  if (name === "Logo 4") {
+  if (name === "NRT") {
     return (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
         <rect x="5" y="7" width="30" height="26" rx="6" />
-        <line x1="5" y1="16" x2="35" y2="16" />
-        <circle cx="12" cy="25" r="2.5" fill="currentColor" />
-        <line x1="18" y1="25" x2="28" y2="25" />
+        <polyline points="11 25 11 15 19 25 19 15" />
+        <path d="M24 15H29C30.5 15 31 16.5 29.5 18L24 21L30 25" stroke="var(--orange)" />
       </svg>
     );
   }
-  if (name === "Logo 5") {
+  if (name === "Lyra") {
     return (
       <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M20 4L34 9V20C34 28 28 34 20 37C12 34 6 28 6 20V9L20 4Z" />
-        <polygon points="20 12 22 17 27 17 23 20 25 25 20 22 15 25 17 20 13 17 18 17" fill="currentColor" fillOpacity="0.25" />
+        <circle cx="20" cy="20" r="14" />
+        <path d="M14 12V26H27" stroke="var(--orange)" strokeWidth="2.6" />
+        <circle cx="25" cy="15" r="3" fill="currentColor" fillOpacity="0.3" />
+      </svg>
+    );
+  }
+  if (name === "Hitachi") {
+    return (
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="20" cy="20" r="5" fill="var(--orange)" fillOpacity="0.3" stroke="var(--orange)" />
+        <line x1="20" y1="4" x2="20" y2="12" />
+        <line x1="20" y1="28" x2="20" y2="36" />
+        <line x1="4" y1="20" x2="12" y2="20" />
+        <line x1="28" y1="20" x2="36" y2="20" />
+        <line x1="9" y1="9" x2="14.5" y2="14.5" />
+        <line x1="25.5" y1="25.5" x2="31" y2="31" />
+        <line x1="31" y1="9" x2="25.5" y2="14.5" />
+        <line x1="14.5" y1="25.5" x2="9" y2="31" />
+      </svg>
+    );
+  }
+  if (name === "Bijilipay") {
+    return (
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="5" y="8" width="30" height="24" rx="5" />
+        <polygon points="22 11 14 21 20 21 18 29 26 19 20 19 22 11" fill="var(--orange)" fillOpacity="0.25" stroke="var(--orange)" />
+      </svg>
+    );
+  }
+  if (name === "Transtrac") {
+    return (
+      <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <polyline points="8 15 30 15 24 9" stroke="var(--orange)" />
+        <polyline points="32 25 10 25 16 31" />
+        <circle cx="20" cy="20" r="3" fill="currentColor" fillOpacity="0.3" />
       </svg>
     );
   }
