@@ -1909,6 +1909,9 @@ export function App() {
                 >
                   <SplitText mode="chars" text="Our Clients & Partners" />
                 </h2>
+                <p className="section-lead" style={{ maxWidth: "60ch", marginInline: "auto", marginTop: "0.75rem", textAlign: "center" }}>
+                  Trusted by banks, financial institutions, payment service providers, and global card networks for mission-critical payment operations.
+                </p>
               </div>
 
               {/* Continuous Sliding Marquee Ticker */}
